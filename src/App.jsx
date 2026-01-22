@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 
-import StudentsTab from "./studentsTab";
+import StudentsTab from "./StudentsTab";
 import SectionsTab from "./SectionsTab";
 import ResultsTab from "./ResultTab";
 
